@@ -1,6 +1,6 @@
 | Sno |Date| Library |version|
 |-----|----|----------------|---------|
-| 1 | 06-11-2020 | @quintype/components  | 2.23.0|
+| 1 | 09-11-2020 | @quintype/components  | 2.23.0|
 
 
 
