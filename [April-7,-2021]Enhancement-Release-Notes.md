@@ -8,7 +8,7 @@
 
 |_Github_id_|_Feature/Defect_|_Description_|_Toggle ON/OFF/NA_|_Automation_|QA Sign-off|DoD|Config Required|
 |---------|--------|--------------|---------|----------|----------|----------|----------|
-|[#345](https://github.com/quintype/ace-planning/issues/345)|Enhancement|Change Accesstype component to accept prod & stg hosts|NA|NA|Yes|NA|No|
+|[#345](https://github.com/quintype/ace-planning/issues/345)|Enhancement|Accesstype component accepts prod & stg hosts|NA|NA|Yes|NA|No|
 
 
 Automation Test Run:
